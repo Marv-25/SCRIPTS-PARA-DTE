@@ -1,0 +1,1 @@
+ruta = "C:/Users/Mar20/OneDrive/Escritorio/Compras-abril"
